@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yjwpGfk2Lk6fWa90yrjrCQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="es.wikipedia.org/wiki/Claro" CVScreenId="460d5adb-c249-4744-8fa2-c47495d9b30f" CvType="AnyWordGroup" DesignTimeRectangle="339, 234, 86, 41" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='firstHeading' tag='SPAN' type='' class='mw-page-title-main' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="868d69c3-1da0-44b4-8e79-b0770342beab" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Claro - Wikipedia, la enciclopedia libre' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="114, 127, 225, 63" FuzzySelectorArgument="&lt;webctrl class='mw-logo' tag='A' type='' aaname=' &amp;#x9; &amp;#x9; &amp;#x9;&amp;#x9; &amp;#x9;&amp;#x9; &amp;#x9; ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="2374494f-8340-4577-ac72-dec222f443d1" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9d89ea8423643a055c418b6a583cea78.png" xmlns="">0YZNKVpxXfEaE4cfcFhXWfg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

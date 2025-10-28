@@ -1,0 +1,6 @@
+{
+  "Name": "RPA_Academia_Wikipedia",
+  "ProjectType": "Process",
+  "Description": "bot wikipedia",
+  "MainFile": "Main.xaml"
+}

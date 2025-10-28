@@ -1,0 +1,14 @@
+﻿{
+  "Name": "A wikiWikipediaPorta…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JvWrQaF9cEqZe4usL7g-tw",
+  "Reference": "vvduhKsf3EWJegfzakIfJA/JvWrQaF9cEqZe4usL7g-tw",
+  "ParentRef": "vvduhKsf3EWJegfzakIfJA/e-NlHog8CEiCHftKZ-1Jjw",
+  "Created": "2025-10-27T18:55:31.3742045Z",
+  "Updated": "2025-10-27T18:55:31.3742045Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

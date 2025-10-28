@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BKKXq9K_2UKuzMqw6ItH2A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="es.wikipedia.org/wiki/Claro" DesignTimeRectangle="339, 398, 1185, 228" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='P' type='' class='' aaname=' es un conglomerado mexicano de servicios de , , ,  y  presente en , de propiedad de la empresa mexicana . La marca fue creada y lanzada por primera vez el 17 de septiembre de 2003 en , a partir de la fusión de varios operadores telefónicos de ese país pertenecientes a .​​  En 2005, América Móvil anunció la expansión de la marca a otros países de .​ ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="13105897-9580-477f-b782-3730794ff8eb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Claro - Wikipedia, la enciclopedia libre' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="114, 127, 225, 63" FullSelectorArgument="&lt;webctrl class='mw-logo' tag='A' /&gt;" Guid="8830db78-d94a-4002-9fc6-2b455de33992" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8e3b4b2bece40e025e902ab6efe6fac5.png" xmlns="">0qY_Sf2WiNEimLNZhJ4V-kw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
